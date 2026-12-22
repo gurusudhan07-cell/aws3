@@ -36,8 +36,4 @@ A responsive personal portfolio website has been prepared in a clean, profession
 - [ ] Working S3 website endpoint
 - [ ] GitHub repository with Module 03 files
 
-## Links
-GitHub repository: https://github.com/gurusudhan07-cell/portfolio-aws
-Current GitHub Pages website: https://gurusudhan07-cell.github.io/portfolio-aws/
-
 **Honesty note:** The current GitHub Pages URL is not an Amazon S3 endpoint. Do not claim S3 deployment until the S3 endpoint has been tested.
